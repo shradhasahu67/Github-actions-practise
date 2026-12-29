@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: run test cases
-        run: echo "running test case"
+        run: echo "running test cases"
   
   
   
