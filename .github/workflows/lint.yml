@@ -1,10 +1,9 @@
-- name: Auto linter
+name: Auto linter
 
-  on: 
-    push:
-      paths: "*.py"
-
-- jobs:
+on: 
+  push:
+    paths: "*.py"
+jobs:
     code:
       runs-on: ubuntu-latest
       steps:
